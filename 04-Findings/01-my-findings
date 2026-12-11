@@ -1,4 +1,4 @@
 Under low security DVWA was very vulnerable
 Under medium securty DVWA was just vulnerable although the HTTP request were many being sent to burp
 Under high security the tests were being restricted and was unable to find vulnerabilities
-the vulnerabilities detected under low and medium security were : SQL injection,Command Injection,Cross-site-scripting ,file upload,bruteforce
+the vulnerabilities detected under low and medium security were : SQL injection,Command Injection,Cross-site-scripting (stored and reflected),file upload,bruteforce
