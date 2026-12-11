@@ -1,0 +1,3 @@
+Under low security DVWA was very vulnerable
+Under medium securty DVWA was just vulnerable although the HTTP request were many being sent to burp
+Under high security the tests were being restricted and was unable to find vulnerabilities
