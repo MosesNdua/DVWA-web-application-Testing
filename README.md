@@ -8,4 +8,6 @@ These weaknesses can expose sensitive information, compromise user accounts and 
 This project uses DVWA as a controlled environment to investigate common web application vulnerabilities and evaluate how different security configurations affect application security.
 
 PROJECT OBJECTIVES
+Configuration of Burp Suite as an intercepting proxy. Capturing and analyzing HTTP requests and responses. Identifying common web application vulnerabilities. Evaluating authentication and session management. Test input validation and injection vulnerabilities. Examining file handling and access control mechanisms. Evaluate security configurations and HTTP headers. Compare vulnerability behavior across DVWA security levels. Document security findings and recommended remediation.
+
 
