@@ -47,12 +47,17 @@ Under medium securty DVWA was just vulnerable although the HTTP request were man
 Under high security the tests were being restricted and was unable to find vulnerabilities
 the vulnerabilities detected under low and medium security were : SQL injection,Command Injection,Cross-site-scripting (stored and reflected),file upload,bruteforce
 
-Phase 5: Recommendations
+Phase 5: RECOMMENDATIONS
 
+SQL Injection	-Use prepared statements and parameterized queries. Validate user input and apply least-privilege database accounts.
+Cross-Site Scripting (XSS)-Implement context-aware output encoding, input validation and Content Security Policy (CSP).
+Command Injection	-Avoid direct execution of operating-system commands. Use secure APIs and strict input allowlisting.
+CSRF- Implement unique CSRF tokens, validate requests and configure SameSite cookie attributes.
+Brute Force- Introduce account lockout policies, login rate limiting, MFA and CAPTCHA where appropriate.
+File Upload	-Restrict file extensions, verify MIME types and file signatures, rename uploaded files and store them outside the web root.
+Security Misconfiguration	Disable unnecessary services, remove default credentials, hide sensitive error messages and regularly update software.
 Propose appropriate remediation measures.
 
-Identify improvements to application security.
 
-Document the final assessment.
 
 
