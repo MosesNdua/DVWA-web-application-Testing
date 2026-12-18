@@ -41,13 +41,11 @@ Test application input handling.
 
 Observe application behaviour under different security levels.
 
-Phase 4: Findings and Analysis
-
-Record identified weaknesses.
-
-Compare security controls.
-
-Evaluate potential security impacts.
+Phase 4: FINDINGS
+Under low security DVWA was very vulnerable
+Under medium securty DVWA was just vulnerable although the HTTP request were many being sent to burp
+Under high security the tests were being restricted and was unable to find vulnerabilities
+the vulnerabilities detected under low and medium security were : SQL injection,Command Injection,Cross-site-scripting (stored and reflected),file upload,bruteforce
 
 Phase 5: Recommendations
 
